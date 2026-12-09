@@ -18,7 +18,7 @@
 #endif
 
 [Setup]
-AppId={{E81247BA-698B-569E-A6DE-E1E1C366EEFB}
+AppId={{5EF8C0B5-0D9E-5F3C-81D6-1035DAF3AE04}
 AppName=scentvec
 AppVersion={#AppVersion}
 AppVerName=scentvec {#AppVersion}
